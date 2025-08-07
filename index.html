@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather ForeCast</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- user input -->
+    <form action="" class="inputForm">
+
+        <input  type="text" class="weatherSearch" placeholder="  Location">
+        <button class="btn" type="reset">search</button>
+        <button class="currentLocation" type="reset">Location</button>
+        <!-- <button type="submit"  class="btn"><i
+                class="fa-solid fa-magnifying-glass"></i></button> -->
+    </form>
+    <!-- location details -->
+    <div class="container">
+        <div class="topLeft">
+            <div class="icon">
+                <i class="fa-solid fa-cloud-moon-rain"></i>
+            </div>
+
+            <div class="text">Fog</div>
+
+
+            <div class="name">Khulna City</div>
+            <div class="lat">28 c</div>
+            <div>
+                <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Location
+                </div>
+            </div>
+
+        </div>
+        <!-- humidity,rain,speed & air pressure details -->
+        <div class="topRight">
+            <div class="humidity">
+
+
+                <div class="up">
+                    <i class="fa-solid fa-droplet"></i>
+                    Humidity
+                </div>
+                <div class="down">50%</div>
+            </div>
+            <div class="air">
+                <img src="" alt="">
+                <div class="up">
+
+                    <i class="fa-solid fa-cloud-arrow-down"></i>Air Pressure
+                </div>
+                <div class="down">1009.483 PS</div>
+            </div>
+            <div class="chances">
+                <div class="up">
+                    <i class="fa-solid fa-umbrella"></i>
+                    Chance of Rain
+                </div>
+                <div class="down">0%</div>
+            </div>
+            <div class="wind">
+                <div class="up"><i class="fa-solid fa-wind"></i>
+                    Wind Speed</div>
+                <div class="down">1.4 km/h</div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- meta information about weather -->
+        <div class="mainDiv">
+            <div class="informationBox">
+                <i class="fa-solid fa-calendar">Date</i>
+                <div class="foreCastDay"></div>
+                <i class="fa-solid fa-droplet">Humidity</i>
+                <div class="avgHumidity"></div>
+                <i class="fa-solid fa-temperature-full">temperture</i>
+                <div class="avgTemp_c"></div>
+                <i class="fa-solid fa-wind">Wind</i>
+                <div class="avgVis_Km"></div>
+            </div>
+            <div class="informationBox">
+                <i class="fa-solid fa-calendar">Date</i>
+                <div class="foreCastDay"></div>
+                <i class="fa-solid fa-droplet">Humidity</i>
+                <div class="avgHumidity"></div>
+                <i class="fa-solid fa-temperature-full">temperture</i>
+                <div class="avgTemp_c"></div>
+                <i class="fa-solid fa-wind">Wind</i>
+                <div class="avgVis_Km"></div>
+            </div>
+            <div class="informationBox">
+                <i class="fa-solid fa-calendar">Date</i>
+                <div class="foreCastDay"></div>
+                <i class="fa-solid fa-droplet">Humidity</i>
+                <div class="avgHumidity"></div>
+                <i class="fa-solid fa-temperature-full">temperture</i>
+                <div class="avgTemp_c"></div>
+                <i class="fa-solid fa-wind">Wind</i>
+                <div class="avgVis_Km"></div>
+            </div>
+            <div class="informationBox">
+                <i class="fa-solid fa-calendar">Date</i>
+                <div class="foreCastDay"></div>
+                <i class="fa-solid fa-droplet">Humidity</i>
+                <div class="avgHumidity"></div>
+                <i class="fa-solid fa-temperature-full">temperture</i>
+                <div class="avgTemp_c"></div>
+                <i class="fa-solid fa-wind">Wind</i>
+                <div class="avgVis_Km"></div>
+            </div>
+            <div class="informationBox">
+                <i class="fa-solid fa-calendar">Date</i>
+                <div class="foreCastDay"></div>
+                <i class="fa-solid fa-droplet">Humidity</i>
+                <div class="avgHumidity"></div>
+                <i class="fa-solid fa-temperature-full">temperture</i>
+                <div class="avgTemp_c"></div>
+                <i class="fa-solid fa-wind">Wind</i>
+                <div class="avgVis_Km"></div>
+            </div>
+
+           
+            </div>
+
+
+
+
+
+        </div>
+    </main>
+    <script src="./app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(lastbg.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+  font-family: "Poppins", sans-serif;
+}
+
+/* weather search */
+
+.inputForm {
+  text-align: center;
+  padding: 20px;
+}
+
+.weatherSearch {
+  padding: 10px;
+  border-bottom-left-radius: 25px;
+  border-top-left-radius: 25px;
+  width: 50%;
+  background: none;
+  color: white;
+  font-size: 16px;
+}
+
+.btn {
+  padding: 13px 12px 11px;
+  border-bottom-right-radius: 25px;
+  border-top-right-radius: 25px;
+  background: none;
+  color: white;
+  border: 1px solid white;
+}
+.currentLocation{
+    padding: 13px 12px 11px;
+  border-radius: 25px;
+
+  background: none;
+  color: white;
+  border: 1px solid white;
+}
+
+.icon {
+  font-size: 70px;
+  margin-top: -50px;
+}
+
+/* temperature & location */
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* left container */
+
+.topLeft {
+  padding: 50px 50px 0px 50px;
+}
+
+.text {
+  font-weight: bold;
+  font-size: 35px;
+}
+.name {
+  font-weight: bold;
+  padding: 2px 0px;
+}
+
+.lat {
+  font-size: 50px;
+  font-weight: 900;
+  padding-top: 25px;
+}
+
+.location {
+  font-weight: bold;
+  padding: 5px;
+}
+
+/* right container */
+.topRight {
+  padding: 0px 70px;
+}
+
+.down {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.air {
+  padding: top 25px;
+}
+
+.chances {
+  padding-top: 25px;
+}
+
+.wind {
+  padding-top: 25px;
+}
+
+/* feature weather forecaset cards */
+.mainDiv {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 80px;
+  /* text-align: center */
+}
+
+.informationBox {
+  height: 250px;
+  width: 200px;
+  /* background-color: white; */
+  border: 2px solid white;
+  border-radius: 25px;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.603);
+  border: none;
+}
+
+.informationBox:hover{
+  padding: 20px;
+}
+
+.foreCastDay {
+  padding: 10px 5px;
+}
+
+.avgHumidity,
+.avgTemp_c,
+.avgVis_Km {
+  padding: 5px;
+}
